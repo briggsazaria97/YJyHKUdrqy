@@ -1,0 +1,18 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+shapes = ['circle', 'square', 'triangle', 'star']
+
+random_color = random.choice(colors)
+random_shape = random.choice(shapes)
+
+if random_color == 'red' and random_shape == 'circle':
+    print("You got a red circle!")
+elif random_color == 'blue' and random_shape == 'square':
+    print("You got a blue square!")
+elif random_color == 'green' and random_shape == 'triangle':
+    print("You got a green triangle!")
+else:
+    print("You got a", random_color, random_shape)
+```
